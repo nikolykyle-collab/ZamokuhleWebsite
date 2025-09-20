@@ -1,0 +1,80 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0a0f2c, #1b1f40);
+  color: #fff;
+  line-height: 1.6;
+}
+
+header {
+  background: #101530;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  color: #ff99cc;
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #ff99cc;
+  color: #0a0f2c;
+}
+
+main {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.3);
+}
+
+h2 {
+  color: #ff99cc;
+  border-bottom: 2px solid #ff99cc;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+p, ul {
+  margin-bottom: 20px;
+}
+
+ul {
+  list-style: square inside;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #101530;
+  margin-top: 40px;
+  font-size: 0.9rem;
+  color: #ccc;
+}
